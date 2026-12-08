@@ -1,0 +1,8 @@
+Application Opened
+Waited for 3 seconds
+Login Completed
+Waited for 3 seconds
+New Employee Added
+Waited for 3 seconds
+Logout Completed
+Waited for 3 seconds
